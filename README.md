@@ -9,18 +9,18 @@
 
   <p>
     <img src="https://img.shields.io/badge/Android-10%2B-3DDC84?style=for-the-badge&logo=android&logoColor=white" alt="Android 10+" />
-    <img src="https://img.shields.io/badge/Release-v1.1.0-FF6F61?style=for-the-badge" alt="Release v1.1.0" />
+    <img src="https://img.shields.io/badge/Release-v1.2.0-FF6F61?style=for-the-badge" alt="Release v1.2.0" />
     <img src="https://img.shields.io/badge/Ads-Zero-111111?style=for-the-badge" alt="Zero Ads" />
     <img src="https://img.shields.io/badge/Curation-Private%20%26%20On--Device-2563EB?style=for-the-badge" alt="Private & On-Device" />
     <img src="https://img.shields.io/badge/Languages-6-7C3AED?style=for-the-badge" alt="6 Languages" />
   </p>
 
   <p>
-    <a href="https://github.com/Nikhil0311-cod/thodar-releases/releases/download/v1.1.0/app-arm64-v8a-release.apk">
-      <img src="https://img.shields.io/badge/Download%20APK%20(arm64--v8a%20%E2%80%A2%2013.89%20MB)-FF6F61?style=for-the-badge&logo=android&logoColor=white" alt="Download arm64-v8a APK" />
+    <a href="https://github.com/Nikhil0311-cod/Thodar-releases/releases/download/v1.2.0/app-arm64-v8a-release.apk">
+      <img src="https://img.shields.io/badge/Download%20APK%20(arm64--v8a%20%E2%80%A2%2013.9%20MB)-FF6F61?style=for-the-badge&logo=android&logoColor=white" alt="Download arm64-v8a APK" />
     </a>
     &nbsp;
-    <a href="https://github.com/Nikhil0311-cod/thodar-releases/releases/latest">
+    <a href="https://github.com/Nikhil0311-cod/Thodar-releases/releases/latest">
       <img src="https://img.shields.io/badge/All%20Downloads%20%26%20Notes-18181B?style=for-the-badge&logo=github&logoColor=white" alt="All Downloads" />
     </a>
   </p>
@@ -41,13 +41,10 @@ Modern news apps drown you in popups, clickbait, and cloud tracking. **Thodar** 
 ## Key Features
 
 ### Real-Time Liquid Glass UI & Adaptive Dock
-Crafted with custom shader refraction, subtle ambient bleed, chromatic edge splitting, bouncy spring motion, and tactile haptics across light and AMOLED dark modes. Pin up to **5 favorite feeds** (or **For You**) in a sleek floating dock that adapts spacing automatically.
+Crafted with custom shader refraction, crisp bevel thickness, chromatic edge splitting, subtle ambient bleed, bouncy spring motion, and tactile haptics across light and AMOLED dark modes. Pin up to **5 favorite feeds** (or **For You**) in a sleek floating dock that adapts spacing automatically.
 
 ### Private, On-Device "For You" Curation
 Inspired by modern discovery feeds—processed **100% on your device**. Thodar learns from the topics you pick during setup, your reading dwell time, and completed articles (including full Indic script support) while preserving feed diversity so no single source dominates.
-
-### Resizable Home-Screen Widget
-A glass-themed **For You** widget (light and dark) shows your top on-device-ranked picks with thumbnails. Resize it taller for more stories or narrower for a compact view, tap a story to jump straight into it, or refresh from the widget.
 
 ### Hybrid AI Summaries (Local & Cloud)
 Read the signal, skip the fluff. Get clean, ChatGPT-style **structured executive briefs** with live streaming text:
@@ -67,22 +64,22 @@ Punchy, idiomatic localization across **English**, **Tamil (தமிழ்)**, 
 
 ---
 
-## Download Thodar v1.1.0
+## Download Thodar v1.2.0
 
 Pick the APK that matches your device. Not sure? Most Android phones released after 2018 use **`arm64-v8a`**.
 
 | Build | Architecture | Size | Best For |
 |---|---|---:|---|
-| **[Download arm64-v8a](https://github.com/Nikhil0311-cod/thodar-releases/releases/download/v1.1.0/app-arm64-v8a-release.apk)** | `arm64-v8a` | **13.92 MB** | **Recommended** — Modern Android phones & tablets |
-| [Download Universal](https://github.com/Nikhil0311-cod/thodar-releases/releases/download/v1.1.0/app-universal-release.apk) | Universal | **35.85 MB** | Works on any Android architecture |
-| [Download armeabi-v7a](https://github.com/Nikhil0311-cod/thodar-releases/releases/download/v1.1.0/app-armeabi-v7a-release.apk) | `armeabi-v7a` | 13.3 MB | Older 32-bit ARM devices |
-| [Download x86_64](https://github.com/Nikhil0311-cod/thodar-releases/releases/download/v1.1.0/app-x86_64-release.apk) | `x86_64` | 15.16 MB | 64-bit emulators & x86 tablets |
-| [Download x86](https://github.com/Nikhil0311-cod/thodar-releases/releases/download/v1.1.0/app-x86-release.apk) | `x86` | 15.17 MB | 32-bit emulators |
+| **[Download arm64-v8a](https://github.com/Nikhil0311-cod/Thodar-releases/releases/download/v1.2.0/app-arm64-v8a-release.apk)** | `arm64-v8a` | **13.9 MB** | **Recommended** — Modern Android phones & tablets |
+| [Download Universal](https://github.com/Nikhil0311-cod/Thodar-releases/releases/download/v1.2.0/app-universal-release.apk) | Universal | **35.83 MB** | Works on any Android architecture |
+| [Download armeabi-v7a](https://github.com/Nikhil0311-cod/Thodar-releases/releases/download/v1.2.0/app-armeabi-v7a-release.apk) | `armeabi-v7a` | 13.28 MB | Older 32-bit ARM devices |
+| [Download x86_64](https://github.com/Nikhil0311-cod/Thodar-releases/releases/download/v1.2.0/app-x86_64-release.apk) | `x86_64` | 15.14 MB | 64-bit emulators & x86 tablets |
+| [Download x86](https://github.com/Nikhil0311-cod/Thodar-releases/releases/download/v1.2.0/app-x86-release.apk) | `x86` | 15.15 MB | 32-bit emulators |
 
 > **Verification:** Every APK in this release is signed with the official Thodar release certificate (`CN=Thodar, O=Thodar, C=IN`, SHA-256 `f631cf4025d21c8c5633810cb2b8447fde6830b9327e6fafec14e5f582488ad3`) and optimized with R8 full-mode shrinking.
 
 ### Quick 3-Step Install
-1. **Download** [`app-arm64-v8a-release.apk`](https://github.com/Nikhil0311-cod/thodar-releases/releases/download/v1.1.0/app-arm64-v8a-release.apk) on your Android 10+ device.
+1. **Download** [`app-arm64-v8a-release.apk`](https://github.com/Nikhil0311-cod/Thodar-releases/releases/download/v1.2.0/app-arm64-v8a-release.apk) on your Android 10+ device.
 2. **Open** the downloaded file and allow *"Install unknown apps"* for your browser or file manager if prompted.
 3. **Launch Thodar**, pick your language and favorite topics, and start reading.
 
@@ -91,7 +88,7 @@ Pick the APK that matches your device. Not sure? Most Android phones released af
 ## Feedback & Bug Reports
 
 Found a bug, have a feature request, or want a feed added to the catalog?
-[**Open an issue here →**](https://github.com/Nikhil0311-cod/thodar-releases/issues)
+[**Open an issue here →**](https://github.com/Nikhil0311-cod/Thodar-releases/issues)
 
 ---
 
