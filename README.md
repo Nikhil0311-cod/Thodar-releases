@@ -90,6 +90,8 @@ Pick the APK that matches your device. Not sure? Most Android phones released af
 Found a bug, have a feature request, or want a feed added to the catalog?
 [**Open an issue here →**](https://github.com/Nikhil0311-cod/Thodar-releases/issues)
 
+> **48-Hour Guarantee:** Any reported issues, bugs, or feature requests are reviewed and resolved within **48 hours**.
+
 ---
 
 ## Proprietary Notice
